@@ -29,4 +29,4 @@ http://simbioses.ca/wiki/doku.php?id=architecture
 11. git rebase --continue
 12. should say it successfully rebases it
 13. then push to refs for code review again
-``git push ssh://hexbinary@source.oscartools.org:29418/oscar HEAD:refs/changes/path/to/change''
+``git push ssh://username@source.oscartools.org:29418/oscar HEAD:refs/changes/path/to/change''
