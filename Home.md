@@ -6,6 +6,9 @@ https://github.com/scoophealth/SCOOP-doc/wiki/OSCAR-Setup-Guide
 ## OSCAR Manual
 http://oscarmanual.org/
 
+## Architecture Notes
+http://simbioses.ca/wiki/doku.php?id=architecture
+
 ##Development Tips
 
 ###Marc Dumontier's Instructions on how to patch a feature commit for merging (Tested once for CDA Feaature)
