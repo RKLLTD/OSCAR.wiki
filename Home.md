@@ -11,10 +11,10 @@ http://simbioses.ca/wiki/doku.php?id=architecture
 
 ## OSCAR Maintenance Tips
 
-lock yourself out?
+###lock yourself out?
 mysql> update security set b_LocalLockSet=0 where user_name='oscardoc';
 
-get rid of expiry
+###get rid of expiry
 mysql> update security set b_ExpireSet=0 where user_name='oscardoc';
 
 ##Development Tips
