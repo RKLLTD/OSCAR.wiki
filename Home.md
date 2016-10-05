@@ -9,6 +9,14 @@ http://oscarmanual.org/
 ## Architecture Notes
 http://simbioses.ca/wiki/doku.php?id=architecture
 
+## OSCAR Maintenance Tips
+
+lock yourself out?
+mysql> update security set b_LocalLockSet=0 where user_name='oscardoc';
+
+get rid of expiry
+mysql> update security set b_ExpireSet=0 where user_name='oscardoc';
+
 ##Development Tips
 
 ###Marc Dumontier's Instructions on how to patch a feature commit for merging (Tested once for CDA Feaature)
