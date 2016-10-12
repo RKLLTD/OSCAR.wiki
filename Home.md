@@ -47,3 +47,12 @@ That ``if you want to build the project and skip the tests run maven with"
 ``and that The tests will need the mysql user 'oscar' (with password 'oscar') to have
 full priviliges to oscar_test database to run. If you want to override username, password, db name, just change the
 variables in src/test/resources/over_ride_config.properties."
+
+###Improve Unit testing performance (courtesy of Raymond Rusk)
+
+Add the following into your /etc/mysql/my.cnf file in [mysqld] section:
+
+&#35 Added so Oscar unit tests don't fail due to foreign key constraints
+default-storage-engine = myisam
+&#35 Added to speed up MySQL unit testing in Oscar
+skip-sync-frm   = OFF
