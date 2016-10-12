@@ -38,3 +38,12 @@ mysql> update security set b_ExpireSet=0 where user_name='oscardoc';
 12. should say it successfully rebases it
 13. then push to refs for code review again
 ``git push ssh://username@source.oscartools.org:29418/oscar HEAD:refs/changes/path/to/change''
+
+###Trouble shooting issues with OSCAR user running unit tests locally
+
+Marc Dumontier informs OSCAR Devel on 2012-03-02 21:58:04
+That ``if you want to build the project and skip the tests run maven with"
+    -Dmaven.test.skip=truehttps://sourceforge.net/p/oscarmcmaster/mailman/message/28922315/
+``and that The tests will need the mysql user 'oscar' (with password 'oscar') to have
+full priviliges to oscar_test database to run. If you want to override username, password, db name, just change the
+variables in src/test/resources/over_ride_config.properties."
