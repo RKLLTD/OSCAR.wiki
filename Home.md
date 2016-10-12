@@ -52,7 +52,7 @@ variables in src/test/resources/over_ride_config.properties."
 
 Add the following into your /etc/mysql/my.cnf file in [mysqld] section:
 
-&#35 Added so Oscar unit tests don't fail due to foreign key constraints
+&#35; Added so Oscar unit tests don't fail due to foreign key constraints
 default-storage-engine = myisam
-&#35 Added to speed up MySQL unit testing in Oscar
+&#35; Added to speed up MySQL unit testing in Oscar
 skip-sync-frm   = OFF
