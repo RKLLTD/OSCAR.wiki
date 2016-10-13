@@ -63,3 +63,11 @@ skip-sync-frm   = OFF
 ###Need to Build in Spite of Unit Test Failures?
 
 You can force creation of the war regardless of error by passing mvn this command-line switch: -Dmaven.test.failure.ignore=true.
+
+###SQL Grammar Exception
+
+Likely a race condition with unit tests. Turn the hibernate.show_sql flag in oscar_mcmaster.properties on for more verbose output from the build.
+
+&#35; true : enable showing sql statement
+&#35;false : disable showing sql statement
+hibernate.show_sql=true
