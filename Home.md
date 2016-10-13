@@ -59,3 +59,7 @@ default-storage-engine = myisam
 &#35; Added to speed up MySQL unit testing in Oscar
 
 skip-sync-frm   = OFF
+
+###Need to Build in Spite of Unit Test Failures?
+
+You can force creation of the war regardless of error by passing mvn this command-line switch: -Dmaven.test.failure.ignore=true.
