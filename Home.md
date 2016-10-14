@@ -71,3 +71,6 @@ Likely a race condition with unit tests. Turn the hibernate.show_sql flag in osc
 &#35; true : enable showing sql statement
 &#35;false : disable showing sql statement
 hibernate.show_sql=true
+
+###Accept Self Signed Cert
+git -c http.sslVerify=false clone https://domain.com/path/to/git
