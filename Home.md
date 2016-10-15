@@ -74,3 +74,7 @@ hibernate.show_sql=true
 
 ###Accept Self Signed Cert
 git -c http.sslVerify=false clone https://domain.com/path/to/git
+
+###Output test errors to console
+Maven classifies JUnit issues in two wasy --- test failures as "Failures" and unexpected exceptions as "Errors". To display the exceptions on the console use the surefire.useFile flag
+mvn clean test -Dsurefire.useFile=false
