@@ -78,3 +78,6 @@ git -c http.sslVerify=false clone https://domain.com/path/to/git
 ###Output test errors to console
 Maven classifies JUnit issues in two wasy --- test failures as "Failures" and unexpected exceptions as "Errors". To display the exceptions on the console use the surefire.useFile flag
 mvn clean test -Dsurefire.useFile=false
+
+###org.apache.tomcat.util.bcel.classfile.ClassFormatException: Invalid byte tag in constant pool
+http://stackoverflow.com/questions/23541532/org-apache-tomcat-util-bcel-classfile-classformatexception-invalid-byte-tag-in
