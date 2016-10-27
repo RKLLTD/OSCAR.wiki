@@ -100,3 +100,9 @@ We also have differing versions of ubuntu for Fieran's dev system vs the CWH pro
 
 this suggests you can't do point release upgrades of ubuntu
 http://askubuntu.com/questions/798456/is-it-possible-to-upgrade-to-a-specific-lts-version
+
+This difference in ubuntu version seems likely to be a core problem which will continue, so I chose to upgrade ubuntu using these instructions
+https://www.digitalocean.com/community/tutorials/how-to-upgrade-ubuntu-12-04-lts-to-ubuntu-14-04-lts
+
+which should get me to 14.04 from 12.04
+
