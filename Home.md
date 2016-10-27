@@ -91,3 +91,9 @@ http://askubuntu.com/questions/428772/how-to-install-specific-version-of-some-pa
 
 how to fix this ... trying now
 http://askubuntu.com/questions/339169/how-to-install-tomcat-7-0-42-on-ubuntu-12-04-3-lts
+
+I'm using 7.0.52 and the CPTSerivce works --- trying to get the same version from here
+https://archive.apache.org/dist/tomcat/tomcat-7/v7.0.52/bin/
+
+We also have differing versions of ubuntu for Fieran's dev system vs the CWH production system
+14.04LTS in dev - 12.04LTS in production. This also explains the difference in the tomcat version.
