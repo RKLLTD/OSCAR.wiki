@@ -106,3 +106,8 @@ https://www.digitalocean.com/community/tutorials/how-to-upgrade-ubuntu-12-04-lts
 
 which should get me to 14.04 from 12.04
 
+#what version of ubuntu am I using
+lsb_release -a
+
+#what version of tomcat am I running?
+in CATALINA_HOME ./catalina.sh version
