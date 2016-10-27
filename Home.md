@@ -104,10 +104,21 @@ http://askubuntu.com/questions/798456/is-it-possible-to-upgrade-to-a-specific-lt
 This difference in ubuntu version seems likely to be a core problem which will continue, so I chose to upgrade ubuntu using these instructions
 https://www.digitalocean.com/community/tutorials/how-to-upgrade-ubuntu-12-04-lts-to-ubuntu-14-04-lts
 
-which should get me to 14.04 from 12.04
+which should get me to 14.04 from 12.04 -- it does
 
 #what version of ubuntu am I using
 lsb_release -a
 
 #what version of tomcat am I running?
 in CATALINA_HOME ./catalina.sh version
+
+#interesting factoid:
+http://stackoverflow.com/questions/30929098/spring-boot-war-file-gets-404-on-ec2
+
+"You are running your external tomcat under a Java 1.7 JRE, while having compiled your code against 1.8.
+
+Strangely, there is no error, and the app appears in the manager app, but then you get a 404 when you're trying to access it.
+
+One way to confirm this is to look at your tomcat log output, you won't see the Spring Boot banner.
+
+To solve this you can compile your code against Java 1.7."
