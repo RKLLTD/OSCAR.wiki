@@ -81,3 +81,13 @@ mvn clean test -Dsurefire.useFile=false
 
 ###org.apache.tomcat.util.bcel.classfile.ClassFormatException: Invalid byte tag in constant pool
 http://stackoverflow.com/questions/23541532/org-apache-tomcat-util-bcel-classfile-classformatexception-invalid-byte-tag-in
+
+###INFO: validateJarFile(/var/lib/tomcat7/webapps/CPTService/WEB-INF/lib/tomcat-embed-el-7.0.52.jar) - jar not loaded. See Servlet Spec 2.3, section 9.7.2. Offending class: javax/el/Expression.class
+
+tried switching JSTL dependency to provided --- resulted in breakage
+
+valuable info about how to determine/set your version
+http://askubuntu.com/questions/428772/how-to-install-specific-version-of-some-package/428778
+
+how to fix this ... trying now
+http://askubuntu.com/questions/339169/how-to-install-tomcat-7-0-42-on-ubuntu-12-04-3-lts
