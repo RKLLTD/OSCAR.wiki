@@ -97,3 +97,6 @@ https://archive.apache.org/dist/tomcat/tomcat-7/v7.0.52/bin/
 
 We also have differing versions of ubuntu for Fieran's dev system vs the CWH production system
 14.04LTS in dev - 12.04LTS in production. This also explains the difference in the tomcat version.
+
+this suggests you can't do point release upgrades of ubuntu
+http://askubuntu.com/questions/798456/is-it-possible-to-upgrade-to-a-specific-lts-version
