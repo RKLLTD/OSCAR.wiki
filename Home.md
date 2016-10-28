@@ -122,3 +122,8 @@ Strangely, there is no error, and the app appears in the manager app, but then y
 One way to confirm this is to look at your tomcat log output, you won't see the Spring Boot banner.
 
 To solve this you can compile your code against Java 1.7."
+
+discovered that though java home is 1.8, tomcat is running 1.7 anyway --- java home is 1.8 for me and for root, but the initd file is show that the real java home is ignored
+https://www.mkyong.com/tomcat/find-out-tomcat-is-using-which-jdk-or-java_home/
+
+more details tomorrow
