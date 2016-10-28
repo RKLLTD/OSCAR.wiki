@@ -153,3 +153,18 @@ from CATALINA_HOME/libsudo
 ln -s ../../java/mysql-connector-java-5.1.28.jar mysql-connector-java-5.1.28.jar
 
 *NOTE - if you use the full path, the link will show as read. if you use the relative path --- in keeping with the other links --- it will show as sky blue like the rest
+
+this fixes the problem
+
+#NEXT ISSUE
+Could not get JDBC Connection; nested exception is java.sql.SQLException: Access denied for user 'cpt'@'localhost' (using password: YES)
+
+mysql -uroot -p
+use mysql;
+select User from user;
+
+--- haven't added cpt user (usr pass cpt cpt) --- better security for production
+
+create user 'cpt'@'localhost' identified by 'cpt';
+
+grant select on cpt.* to 'cpt'@'localhost';
