@@ -138,3 +138,7 @@ Caused by: java.lang.ClassNotFoundException: com.mysql.jdbc.Driver
 No clear answer for this so far --- was using the mysql connector as per how it is done is OSCAR
 Moving to the Tomcat JDBC connector to see if it makes a difference -https://mvnrepository.com/artifact/org.apache.tomcat/tomcat-jdbc/9.0.0.M11
 
+New Error Message -
+
+There was an unexpected error (type=Internal Server Error, status=500).
+Could not get JDBC Connection; nested exception is java.sql.SQLException: Unable to load class: com.mysql.jdbc.Driver from ClassLoader:WebappClassLoader context: /CPTService delegate: false repositories: /WEB-INF/classes/ ----------> Parent Classloader: org.apache.catalina.loader.StandardClassLoader@1876d2ec ;ClassLoader:WebappClassLoader context: /CPTService delegate: false repositories: /WEB-INF/classes/ ----------> Parent Classloader: org.apache.catalina.loader.StandardClassLoader@1876d2ec
