@@ -147,3 +147,9 @@ the tomcat jdbc thing is really just an interface --- you need specifics to conn
 in CATALINA_HOME/lib you'll find the shared resources. This is full of symlinks to the jars in /usr/share/java
 
 check /usr/share/java --- you'll probably have a mysql connector jar in there --- add a symlink in the tomcat shared libs in CATALINA_HOME
+
+from CATALINA_HOME/libsudo 
+
+ln -s ../../java/mysql-connector-java-5.1.28.jar mysql-connector-java-5.1.28.jar
+
+*NOTE - if you use the full path, the link will show as read. if you use the relative path --- in keeping with the other links --- it will show as sky blue like the rest
