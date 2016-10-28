@@ -134,3 +134,7 @@ Posted by me here as well --- https://coderanch.com/t/672085/Tomcat#3142881
 #JDBC Driver not found
 Next Problem -
 Caused by: java.lang.ClassNotFoundException: com.mysql.jdbc.Driver
+
+No clear answer for this so far --- was using the mysql connector as per how it is done is OSCAR
+Moving to the Tomcat JDBC connector to see if it makes a difference -https://mvnrepository.com/artifact/org.apache.tomcat/tomcat-jdbc/9.0.0.M11
+
