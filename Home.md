@@ -2,7 +2,7 @@
 
 ## How to Install OSCAR by script - Gives you code level access but no development tools
 
-[script](https://github.com/RKLLTD/OSCAR/wiki/OSCAR-Build-Script)
+[script](https://github.com/RKLLTD/OSCAR/blob/master/oscar_setup.sh)
 ## How to Install OSCAR DEB
 http://oscarmanual.org/15/developers/installation/reference
 
