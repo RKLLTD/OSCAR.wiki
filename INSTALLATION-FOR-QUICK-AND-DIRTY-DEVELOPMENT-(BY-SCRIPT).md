@@ -1,0 +1,3 @@
+#Installation by Script
+
+A [script](https://github.com/RKLLTD/OSCAR/blob/master/oscar_setup.sh) is provided for automated deployment of OSCAR. This downloads the project source and builds while skipping tests. It is a modification of an original script authored by Raymond Rusk for the [SCOOP Health Project](https://github.com/scoophealth). The script assumes that oracle Java 8 has been installed. It can be executed by downloading or copying the script to a ubuntu host, setting permissions to executable and then running it.
