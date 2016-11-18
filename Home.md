@@ -6,6 +6,7 @@ As part of the Nova Scotia Physician’s Manual Modernization Project (PMMP) RKL
 1. [OSCAR Installation for Demonstration](https://github.com/RKLLTD/OSCAR/wiki/INSTALLATION-FOR-DEMONSTRATION-(BY-PACKAGE))
 2. [OSCAR Installation for Quick and Dirty Development](https://github.com/RKLLTD/OSCAR/wiki/INSTALLATION-FOR-QUICK-AND-DIRTY-DEVELOPMENT-(BY-SCRIPT))
 3. [OSCAR Installation for Substantive Development](https://github.com/RKLLTD/OSCAR/wiki/INSTALLATION-FOR-SUBSTANTIVE-DEVELOPMENT-(MANUAL))
+
 ## How to Install OSCAR for Development
 https://github.com/scoophealth/SCOOP-doc/wiki/OSCAR-Setup-Guide
 
