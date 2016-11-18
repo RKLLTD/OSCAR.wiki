@@ -1,6 +1,10 @@
 # Welcome to RKL's OSCAR wiki!
 
-[OSCAR Installation for Demonstration](blah)
+As part of the Nova Scotia Physician’s Manual Modernization Project (PMMP) RKL has been exploring the implementation of clinical coding features in the OSCAR EMR. Here we provide some of our findings as a quickstart guide. We begin with three sets of installation instructions for demonstration, quick and dirty development and substantive development.
+
+
+1. [OSCAR Installation for Demonstration](https://github.com/RKLLTD/OSCAR/wiki/INSTALLATION-FOR-DEMONSTRATION-(BY-PACKAGE))
+2. [OSCAR Installation for Quick and Dirty Development](https://github.com/RKLLTD/OSCAR/wiki/INSTALLATION-FOR-QUICK-AND-DIRTY-DEVELOPMENT-(BY-SCRIPT))
 
 ## How to Install OSCAR for Development
 https://github.com/scoophealth/SCOOP-doc/wiki/OSCAR-Setup-Guide
