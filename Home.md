@@ -30,7 +30,7 @@ mysql> update security set b_ExpireSet=0 where user_name='oscardoc';
 7. git rebase -i origin/master
 8. this will finish, or likely not, and you will have conflicts
 9. git status
-9.a. the last set of files are the ones with conflicts..so for example
+  a. the last set of files are the ones with conflicts..so for example
 ``git add src/main/resources/oscar_mcmaster.properties'' #do this after editing the file and fixing the conflict
 10. if you do that for all the files, and do a git status again, you shouldn't have anything left in that section
 11. git rebase --continue
